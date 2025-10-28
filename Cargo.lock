@@ -134,6 +134,7 @@ name = "agave-geyser-plugin-interface"
 version = "3.0.7"
 dependencies = [
  "log",
+ "serde",
  "solana-clock",
  "solana-hash",
  "solana-signature",

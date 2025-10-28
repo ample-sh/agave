@@ -20,3 +20,4 @@ solana-signature = { workspace = true }
 solana-transaction = { workspace = true }
 solana-transaction-status = { workspace = true }
 thiserror = { workspace = true }
+serde = { workspace = true, features = ["derive"], version = "1.0.219" }
