@@ -128,7 +128,7 @@ impl GeyserPluginManager {
     ///
     /// The string returned is the name of the plugin loaded, which can only be accessed once
     /// the plugin has been loaded and calling the name method.
-    pub(crate) fn load_plugin(
+    pub fn load_plugin(
         &mut self,
         geyser_plugin_config_file: impl AsRef<Path>,
     ) -> JsonRpcResult<String> {
